@@ -6,7 +6,7 @@ function App() {
   const [status, setStatus] = useState('')
 
   useEffect(() => {
-    fetch('http://localhost:5000')
+    fetch('https://mern-backend-2vto.onrender.com')
       .then((response) => response.text())
       .then((data) => {
         setMessage(data)
